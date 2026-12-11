@@ -18,10 +18,10 @@ public class BerryPickup : MonoBehaviour
 
         if (player != null)
         {
-            // First add the energy (the Energy property clamps it safely at maxEnergy)
+            
             player.Energy += itemData.EnergyRestore;
 
-            // Then read player.Energy so it prints the exact amount you have AFTER restoring
+            
             Debug.Log("Collected " + itemData.ItemName + " (+" + itemData.EnergyRestore + " energy). Energy left: " + player.Energy);
 
             Destroy(gameObject);
